@@ -52,6 +52,16 @@ The assistant uses LangGraph to coordinate different agents and tools, while SQL
 * Pandas
 * Requests
 
+## Application Screenshots
+
+### Streamlit Application Interface
+
+![Streamlit Application](streamlit_application.png)
+
+### System Architecture Diagram
+
+![System Architecture](architecture_diagram.png)
+
 ## Project Structure
 
 ```text
@@ -520,3 +530,12 @@ streamlit run main.py
 ```
 
 Both terminals must remain running while using the application.
+
+## Author
+
+**Nurhafni Amani Binti Zaki**
+
+Interested in Artificial Intelligence, Machine Learning, 
+Agentic AI and intelligent application development.
+
+GitHub: https://github.com/nrhafniizaki-blip
